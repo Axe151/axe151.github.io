@@ -172,6 +172,21 @@
   .cm-head button{background:var(--bg-2);border:1px solid var(--line);border-radius:8px;width:34px;height:34px;cursor:pointer;color:var(--text);font-size:1rem}
   #certModalImg{display:block;width:100%;height:auto;max-height:55vh;object-fit:contain;background:#fff}
 
+  .st-ctx{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.2rem}
+  @media (max-width:860px){.st-ctx,.st-two{grid-template-columns:1fr}}
+  .st-mission{margin-bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;align-items:flex-start}
+  .st-mission ol{padding-left:1.2rem;display:grid;gap:.35rem;font-size:.93rem}
+  .st-mission code{font-family:var(--mono);font-size:.82rem;background:var(--bg-2);padding:.05rem .3rem;border-radius:4px}
+  .st-need,.st-res{font-size:.95rem}
+  .st-res{color:var(--accent-2)}
+  .st-two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;width:100%}
+  .st-two div{background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;font-size:.9rem}
+  .st-two h5{font-family:var(--mono);font-size:.78rem;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+  .st-shots{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+  .proj .proj-btn.st-shot,.st-shot{width:120px;height:90px;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg-2);cursor:zoom-in}
+  .st-shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .st-shot:hover{border-color:var(--accent)}
+  .st-comp ul{padding-left:1.1rem;display:grid;gap:.4rem;font-size:.93rem}
   .rect-sub{font-family:var(--mono);font-size:.9rem;color:var(--muted);margin:.2rem 0 .6rem}
   .rect-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
   @media (max-width:760px){.rect-cards{grid-template-columns:1fr}}
@@ -232,6 +247,7 @@
       <button class="burger" aria-expanded="false" aria-controls="menu">menu</button>
       <ul id="menu">
         <li><a href="#cv">CV</a></li>
+        <li><a href="#stage">Stage</a></li>
         <li><a href="#realisations">Réalisations</a></li>
         <li><a href="#veille">Veille</a></li>
         <li><a href="#certifications">Certifications</a></li>
@@ -281,7 +297,7 @@
             <h3>Expérience professionnelle</h3>
             <ul class="tl">
               <li><span class="date">Janvier 2027 · à venir</span><h4>Stage de 2<sup>e</sup> année — Micro Technique</h4><p>Rouen. Entreprise de services informatiques pour les professionnels en Normandie : audit et conseil, installation et maintenance de matériel, assistance à distance.</p></li>
-              <li><span class="date">26 mai — 26 juin 2026 · 1 mois</span><h4>Stage de 1<sup>re</sup> année BTS — Autoliv</h4><p>Service informatique, Gournay-en-Bray. Création d'un annuaire automatisé des employés : traitement des données en Python, interface web de recherche avec QR codes, intégration d'une API SMS, déploiement sur Raspberry Pi.</p></li>
+              <li><span class="date">26 mai — 26 juin 2026 · 1 mois</span><h4>Stage de 1<sup>re</sup> année BTS — Autoliv</h4><p>Service informatique, Gournay-en-Bray. Administration d'un switch Cisco (VLAN, SSH), flashage et configuration de bornes Wi-Fi Cisco Aironet (TFTP depuis un Raspberry Pi), et création d'un annuaire automatisé des employés : traitement des données en Python, interface web de recherche avec QR codes, intégration d'une API SMS, déploiement sur Raspberry Pi.</p></li>
               <li><span class="date">6 — 31 mars 2023 · 4 semaines</span><h4>Stage de Terminale Bac Pro — Autoliv</h4><p>Service informatique, Gournay-en-Bray. Configuration d'une borne Wi-Fi Cisco en CLI (SSID, WPA2/AES, 5 GHz), installation de systèmes d'exploitation, maintenance matérielle.</p></li>
             </ul>
           </div>
@@ -314,11 +330,78 @@
     </div>
   </section>
 
+  <!-- STAGE -->
+  <section id="stage">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-num">02.</span><h2>Stage</h2>
+        <p>Stage de 1<sup>re</sup> année de BTS SIO au service informatique d'<strong style="color:var(--text)">Autoliv</strong>, à Gournay-en-Bray, du 26 mai au 26 juin 2026 (1 mois). Étude de cas de mes missions, avec les preuves.</p>
+      </div>
+      <div class="st-ctx">
+        <div class="card reveal">
+          <h3>L'entreprise</h3>
+          <p>Autoliv est un leader mondial des systèmes de sécurité automobile (airbags, ceintures, volants, capteurs), fondé en 1953 en Suède. Sur le site de Gournay-en-Bray, le service informatique assure la maintenance des postes, l'assistance aux utilisateurs, la gestion du réseau et la sécurité du système d'information. Une panne peut directement arrêter la production.</p>
+          <p class="m" style="font-size:.88rem;margin-top:.6rem">Tuteur : Jean-Luc Legrand, service informatique.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Environnement technique</h3>
+          <div class="chips"><span class="chip">Windows 11</span><span class="chip">Switch Cisco Catalyst 3750-X</span><span class="chip">Cisco IOS</span><span class="chip">AP Cisco Aironet 2702</span><span class="chip">Raspberry Pi / Linux</span><span class="chip">PuTTY</span><span class="chip">Minicom</span><span class="chip">TFTP</span><span class="chip">PoE</span><span class="chip">Microsoft 365</span></div>
+          <p class="m" style="font-size:.88rem;margin-top:.8rem">Réseau segmenté en VLAN : VLAN 10 en adressage IP fixe, VLAN 20 en DHCP.</p>
+        </div>
+      </div>
+
+      <article class="card st-mission reveal">
+        <span class="rect-tag">Mission 1</span>
+        <h3>Administration d'un switch Cisco Catalyst 3750-X</h3>
+        <p class="st-need"><b>Besoin :</b> configurer un switch (niveaux 2 et 3) pour séparer les postes fixes et le Wi-Fi, et pouvoir l'administrer à distance.</p>
+        <ol>
+          <li>Connexion en câble console : port COM6 repéré dans le gestionnaire de périphériques, puis PuTTY en mode Serial.</li>
+          <li>Configuration de base : nom <code>SW1</code>, compte administrateur avec mot de passe chiffré, passerelle par défaut 192.168.1.1.</li>
+          <li>Accès SSH : nom de domaine, clé RSA, utilisateur local, lignes VTY en <code>login local</code> et <code>transport input ssh</code>.</li>
+          <li>Création des VLAN : VLAN 10 « Bureau » (ports Gi1/0/2 à 24, IP fixe) et VLAN 20 « WIFI » (ports Gi1/0/25 à 48, DHCP).</li>
+          <li>Tests : PC branché sur plusieurs ports pour vérifier l'adressage, <code>show vlan brief</code> et <code>show running-config</code>, puis sauvegarde.</li>
+        </ol>
+        <p class="st-res"><b>Résultat :</b> switch opérationnel, réseau segmenté et administrable à distance en SSH.</p>
+        <div class="st-shots"><button type="button" class="proj-btn st-shot" data-p="stswitch" data-i="0" title="Switch Cisco Catalyst 3750-X (48 ports PoE) à configurer"><img src="projets/stage-switch-1.webp" alt="Switch Cisco Catalyst 3750-X (48 ports PoE) à configurer" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stswitch" data-i="1" title="PuTTY en connexion série sur le port COM6"><img src="projets/stage-switch-2.webp" alt="PuTTY en connexion série sur le port COM6" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stswitch" data-i="2" title="show vlan brief : VLAN 10 « Bureau » et VLAN 20 « WIFI »"><img src="projets/stage-switch-3.webp" alt="show vlan brief : VLAN 10 « Bureau » et VLAN 20 « WIFI »" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stswitch" data-i="3" title="show running-config : routage IP et pool DHCP"><img src="projets/stage-switch-4.webp" alt="show running-config : routage IP et pool DHCP" loading="lazy"></button></div>
+      </article>
+
+      <article class="card st-mission reveal">
+        <span class="rect-tag">Mission 2</span>
+        <h3>Remise en service de bornes Wi-Fi Cisco Aironet</h3>
+        <p class="st-need"><b>Besoin :</b> une dizaine de points d'accès Cisco Aironet AIR-CAP2702I-E-K9 à réutiliser : les nettoyer, les flasher avec un nouveau firmware et leur appliquer la configuration de l'entreprise.</p>
+        <ol>
+          <li>Nettoyage et vérification de l'état de chaque point d'accès.</li>
+          <li>Câblage : injecteur PoE (OUT vers l'AP, IN vers le switch) et câble console USB vers un Raspberry Pi.</li>
+          <li>Connexion série avec Minicom, puis passage en mode configuration (bouton Mode maintenu 10 secondes au démarrage).</li>
+          <li>Serveur TFTP sur le Raspberry Pi, paramètre <code>TFTP_SERVER</code> sur l'AP, puis téléchargement du firmware avec <code>tar -xtract</code>.</li>
+          <li>Application de la configuration fournie par l'entreprise (fichier texte).</li>
+          <li>Tests : réseaux Network_5GHZ et Network_2.4GHZ visibles, connexion réussie sur les deux bandes et adresse IP obtenue par DHCP (pas d'APIPA).</li>
+        </ol>
+        <div class="st-two">
+          <div><h5>Pourquoi TFTP ?</h5><p>En mode bootloader, l'AP n'a pas encore de système complet : seul TFTP, très léger et sans authentification, est disponible. FTP ou SCP n'étaient pas utilisables à ce stade.</p></div>
+          <div><h5>Problème rencontré</h5><p>Le transfert échouait (« connection timed out ») alors que l'adressage et le câblage étaient corrects. Cause : le pare-feu du Raspberry Pi bloquait le port UDP 69. Une fois le port autorisé, le transfert a fonctionné.</p></div>
+        </div>
+        <p class="st-res"><b>Résultat :</b> bornes flashées, configurées et testées, prêtes à être redéployées.</p>
+        <div class="st-shots"><button type="button" class="proj-btn st-shot" data-p="stap" data-i="0" title="Point d'accès Cisco Aironet alimenté en PoE"><img src="projets/stage-ap-1.webp" alt="Point d'accès Cisco Aironet alimenté en PoE" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stap" data-i="1" title="Injecteur PoE : IN vers le switch, OUT vers l'AP"><img src="projets/stage-ap-2.webp" alt="Injecteur PoE : IN vers le switch, OUT vers l'AP" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stap" data-i="2" title="Bouton Mode maintenu pour passer l'AP en mode configuration"><img src="projets/stage-ap-3.webp" alt="Bouton Mode maintenu pour passer l'AP en mode configuration" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stap" data-i="3" title="Transfert du firmware en TFTP et configuration du serveur TFTP"><img src="projets/stage-ap-4.webp" alt="Transfert du firmware en TFTP et configuration du serveur TFTP" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stap" data-i="4" title="Réseaux Network_5GHZ et Network_2.4GHZ visibles"><img src="projets/stage-ap-5.webp" alt="Réseaux Network_5GHZ et Network_2.4GHZ visibles" loading="lazy"></button><button type="button" class="proj-btn st-shot" data-p="stap" data-i="5" title="Adresse IP obtenue par DHCP (pas d'APIPA)"><img src="projets/stage-ap-6.webp" alt="Adresse IP obtenue par DHCP (pas d'APIPA)" loading="lazy"></button></div>
+      </article>
+
+      <div class="card st-comp reveal">
+        <h3>Compétences du bloc 1 mobilisées</h3>
+        <ul>
+          <li><b>Gérer le patrimoine informatique</b> : recenser et identifier les ressources numériques ; vérifier les conditions de la continuité d'un service informatique.</li>
+          <li><b>Répondre aux incidents et aux demandes d'assistance et d'évolution</b> : traiter des demandes concernant les services réseau et système, applicatifs (diagnostic du blocage TFTP).</li>
+          <li><b>Mettre à disposition des utilisateurs un service informatique</b> : déployer un service ; réaliser les tests d'intégration et d'acceptation d'un service.</li>
+        </ul>
+        <p class="rect-links" style="margin-top:.8rem"><a href="docs/attestation-stage-autoliv-2026.pdf" target="_blank" rel="noopener">Attestation de stage ›</a></p>
+      </div>
+    </div>
+  </section>
+
   <!-- REALISATIONS -->
   <section id="realisations">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">02.</span><h2>Réalisations</h2>
+        <span class="sec-num">03.</span><h2>Réalisations</h2>
         <p>Mes projets, classés par domaine, avec les compétences du référentiel E5 qu'ils couvrent.</p>
       </div>
       <div class="filters reveal" role="group" aria-label="Filtrer les réalisations">
@@ -424,7 +507,7 @@
   <section id="veille">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">03.</span><h2>Veille technologique</h2>
+        <span class="sec-num">04.</span><h2>Veille technologique</h2>
         <p>Thème : <strong style="color:var(--text)">la cyberdéfense en entreprise</strong>. Attaques, failles exploitées, réglementation (NIS 2) et leçons à en tirer pour protéger un système d'information, suivies mois par mois de juin à novembre 2026.</p>
       </div>
       <p class="born reveal"><strong style="color:var(--text)">Bornage :</strong> je suis les cyberattaques, les failles exploitées et la réglementation (NIS 2, RGPD) qui touchent les entreprises et les organisations publiques, en France et en Europe, de juin à novembre 2026. J'exclus la cybersécurité des particuliers, les aspects militaires et le détail technique des attaques.</p>
@@ -480,7 +563,7 @@
   <section id="certifications">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">04.</span><h2>Certifications</h2>
+        <span class="sec-num">05.</span><h2>Certifications</h2>
         <p>Parcours de certifications complémentaires (PCC).</p>
       </div>
       <h3 class="reveal">Certifications obligatoires</h3>
@@ -506,7 +589,7 @@
   <section id="rectorat">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="sec-num">05.</span><h2>Rectorat</h2>
+        <span class="sec-num">06.</span><h2>Rectorat</h2>
         <p class="rect-sub">BTS SIO option SISR · Session 2027</p>
         <p>Tableau de synthèse des réalisations professionnelles, attestations de stage et éléments spécifiques aux épreuves E5 et E6.</p>
       </div>
@@ -549,6 +632,7 @@
             <tr data-c="3,6"><td>Portfolio en ligne (GitHub Pages)</td></tr>
             <tr data-c="6"><td>Veille technologique et certifications PIX, ANSSI, Cisco</td></tr>
             <tr class="grp"><td colspan="7">Milieu professionnel — 1re année</td></tr>
+            <tr data-c="1,2,5"><td>Switch Cisco (VLAN, SSH) et bornes Wi-Fi Cisco (TFTP) — stage Autoliv (2026)</td></tr>
             <tr data-c="1,3,4,5"><td>Annuaire automatisé des employés — stage Autoliv (2026)</td></tr>
             <tr class="grp"><td colspan="7">Milieu professionnel — 2e année</td></tr>
             <tr data-c=""><td>Stage Micro Technique (Rouen) — janvier 2027</td></tr>
@@ -581,7 +665,7 @@
   <!-- CONTACT -->
   <section id="contact">
     <div class="wrap">
-      <div class="sec-head reveal"><span class="sec-num">06.</span><h2>Contact</h2></div>
+      <div class="sec-head reveal"><span class="sec-num">07.</span><h2>Contact</h2></div>
       <div class="contact">
         <div class="card reveal">
           <p class="m" style="font-family:var(--mono);font-size:.85rem">$ echo "Travaillons ensemble"</p>
@@ -646,6 +730,8 @@
 
   // Détail des réalisations
   const PROJ = {"ad": {"t": "Infrastructure Active Directory et GPO", "ctx": "Projet en binôme : mettre en place un annuaire Active Directory pour la mairie fictive evi-mairie.local afin de centraliser l'authentification et les droits d'accès.", "steps": ["Nommage du serveur Windows Server et promotion en contrôleur de domaine (AD DS + DNS).", "Jonction des postes clients au domaine.", "Création des comptes utilisateurs et des groupes de sécurité métiers.", "GPO d'ouverture de session qui lance BGInfo (script PowerShell déposé dans SYSVOL) pour afficher les infos du poste sur le fond d'écran.", "Test sur un client Windows 11 avec gpupdate /force."], "tools": ["Windows Server", "AD DS", "DNS", "GPO", "PowerShell", "BGInfo"], "imgs": [["ad-1", "Utilisateurs et groupes dans la console Active Directory"], ["ad-2", "Ouverture de session sur le domaine depuis un poste client"], ["ad-3", "Champs affichés par BGInfo"], ["ad-4", "Application de la GPO avec gpupdate /force"]]}, "ilot": {"t": "Îlot réseau et segmentation en VLAN", "ctx": "En salle SISR, chaque binôme installe et administre son propre îlot réseau. Le mien utilise les VLAN 41 à 45.", "steps": ["Brassage de la baie : panneau 24 ports, routeur VPN TP-Link Omada ER7206 et switch HP 2530-8G.", "Installation des postes de travail de la salle (un serveur et un client).", "Diagnostic d'un poste : disque dur défectueux non détecté, remplacé par un nouveau disque.", "Segmentation du réseau en VLAN, d'abord maquettée sous Packet Tracer (VLAN, routage inter-VLAN, ACL)."], "tools": ["Câblage / brassage", "Switch HP", "TP-Link Omada", "VLAN", "Cisco Packet Tracer"], "imgs": [["ilot-1", "Baie de brassage de l'îlot"], ["ilot-2", "Postes de travail installés"], ["ilot-3", "Remplacement du disque dur défectueux"]]}, "syslog": {"t": "Centralisation des logs : Syslog vers Wazuh", "ctx": "Projet SISR : centraliser les logs de tous les équipements réseau (switchs, etc.) vers Wazuh hébergé sur Proxmox. Première étape : l'envoi Syslog depuis un switch Cisco.", "steps": ["Connexion console au switch Cisco 3750E avec PuTTY.", "Configuration : adresse IP sur le Vlan1, logging host, niveau informational et facility local6.", "Côté serveur : IP fixe, ouverture du port UDP 514 dans le pare-feu, collecteur Syslog.", "Test : passage en mode configuration et réception du message %SYS-5-CONFIG_I.", "Suite du projet : intégration des logs dans Wazuh sur Proxmox."], "tools": ["Cisco IOS", "Syslog", "PuTTY", "Wazuh", "Proxmox"], "imgs": [["syslog-1", "show ip interface brief : Vlan1 et le port Gi4/0/1 sont up"], ["syslog-2", "Logs du switch reçus par le serveur Syslog"], ["syslog-3", "Collecteur Syslog actif"]]}, "pfsense": {"t": "Pare-feu pfSense et DMZ", "ctx": "TP en machines virtuelles VirtualBox : protéger un LAN et publier un serveur web placé en DMZ.", "steps": ["Installation de pfSense et adressage des interfaces (LAN 10.42.1.0/24, DMZ 10.42.2.0/24).", "Serveur DHCP sur le LAN, résolution DNS et réglages de l'assistant.", "Création d'alias et de règles de filtrage pour le LAN, la DMZ et le WAN.", "Redirection de port (NAT) vers le serveur web nginx en DMZ.", "Tests depuis le client : ce qui doit passer passe, le reste est bloqué."], "tools": ["pfSense", "VirtualBox", "DHCP / DNS", "NAT", "nginx"], "imgs": [["pfsense-1", "Tableau de bord pfSense"], ["pfsense-2", "Règles de filtrage du LAN"], ["pfsense-3", "Règles de filtrage de la DMZ"], ["pfsense-4", "Serveur nginx joignable en DMZ"]]}, "truenas": {"t": "Stockage réseau avec TrueNAS", "ctx": "Mettre en place un NAS en machine virtuelle et l'utiliser comme cible de sauvegarde pour un client Ubuntu.", "steps": ["VM TrueNAS : un disque système et deux disques de 20 Go.", "Création du pool « sauvegarde » en miroir (RAID 1).", "Datasets, utilisateurs et droits d'accès.", "Partages SMB et NFS, puis montage depuis le client Ubuntu pour y copier des sauvegardes."], "tools": ["TrueNAS", "RAID 1", "SMB", "NFS", "Ubuntu"], "imgs": [["truenas-1", "Tableau de bord TrueNAS"], ["truenas-2", "Pool de stockage en miroir"], ["truenas-3", "Partages réseau SMB et NFS"]]}, "glpi": {"t": "Gestion de parc avec GLPI", "ctx": "Déployer l'outil de gestion de parc et de ticketing GLPI sur un serveur Linux.", "steps": ["Installation de la pile LAMP : Apache, PHP 8.4 et MariaDB.", "Téléchargement de GLPI 11.0.9, déploiement dans /var/www/glpi et droits pour www-data.", "Configuration d'un VirtualHost Apache dédié.", "Assistant d'installation : vérification des prérequis, connexion à la base, création des tables."], "tools": ["Debian / Linux", "Apache", "PHP", "MariaDB", "GLPI"], "imgs": [["glpi-1", "Page de connexion GLPI"], ["glpi-2", "Installation terminée"], ["glpi-3", "VirtualHost Apache pour GLPI"]]}, "sql": {"t": "Modélisation et droits SQL", "ctx": "Sécuriser une base MySQL en donnant à chaque utilisateur uniquement les droits dont il a besoin.", "steps": ["Création de la base et des tables.", "Création d'utilisateurs MySQL dédiés.", "Attribution de privilèges ciblés avec GRANT sur des tables précises.", "Vérification : une action non autorisée (CREATE) est bien refusée."], "tools": ["MySQL", "phpMyAdmin", "SQL"], "imgs": [["sql-1", "Administration de la base avec phpMyAdmin"], ["sql-2", "Action refusée : droits insuffisants"]]}, "apache": {"t": "Serveur web Apache sous Linux", "ctx": "TP : publier une page web sur un serveur Linux.", "steps": ["Mise à jour du système avec apt.", "Installation d'Apache2 et vérification du service avec systemctl.", "Configuration du pare-feu UFW (profils Apache).", "Création d'une page d'accueil personnalisée dans /var/www/html."], "tools": ["Ubuntu", "Apache2", "UFW", "HTML"], "imgs": [["apache-1", "Service Apache actif"], ["apache-2", "Page d'accueil personnalisée"], ["apache-3", "Profils Apache disponibles dans UFW"]]}, "portfolio": {"t": "Ce portfolio", "ctx": "Créer ma vitrine professionnelle pour l'épreuve E5 et mes recherches de stage.", "steps": ["Page unique en HTML, CSS et JavaScript, sans framework.", "Sections CV, réalisations, veille, certifications et tableau E5.", "Certificats et réalisations consultables dans des fenêtres de détail.", "Hébergement gratuit sur GitHub Pages, chaque modification est versionnée."], "tools": ["HTML", "CSS", "JavaScript", "Git", "GitHub Pages"], "imgs": [["portfolio-1", "Page d'accueil du portfolio"], ["portfolio-2", "Section Certifications"]]}, "autoliv": {"t": "Annuaire automatisé — Autoliv", "ctx": "Stage de 1re année BTS au service informatique d'Autoliv (Gournay-en-Bray), du 26 mai au 26 juin 2026.", "steps": ["Traitement automatique des données des employés en Python (fichiers CSV).", "Interface web de recherche avec une fiche par employé et un QR code.", "Intégration d'une API d'envoi de SMS.", "Déploiement sur un Raspberry Pi sous Linux."], "tools": ["Python", "Flask / PHP", "API SMS", "Raspberry Pi", "Linux"], "imgs": []}, "wifi": {"t": "Borne Wi-Fi Cisco en CLI", "ctx": "Stage de Terminale Bac Pro au service informatique d'Autoliv (Gournay-en-Bray), en mars 2023.", "steps": ["Connexion au point d'accès Cisco par câble console avec PuTTY.", "Configuration du SSID.", "Sécurisation en WPA2 avec chiffrement AES.", "Activation et réglage de la radio 5 GHz."], "tools": ["Cisco IOS", "PuTTY", "WPA2 / AES", "Wi-Fi 5 GHz"], "imgs": []}};
+  PROJ.stswitch={t:"Stage — Switch Cisco Catalyst 3750-X",ctx:"Configuration d'un switch Cisco pendant mon stage chez Autoliv (mai-juin 2026).",steps:["Connexion console avec PuTTY (COM6).","Configuration de base et accès SSH.","VLAN 10 « Bureau » et VLAN 20 « WIFI ».","Tests et sauvegarde de la configuration."],tools:["Cisco IOS","PuTTY","VLAN","SSH"],imgs:[["stage-switch-1","Switch Cisco Catalyst 3750-X (48 ports PoE) à configurer"],["stage-switch-2","PuTTY en connexion série sur le port COM6"],["stage-switch-3","show vlan brief : VLAN 10 « Bureau » et VLAN 20 « WIFI »"],["stage-switch-4","show running-config : routage IP et pool DHCP"]]};
+  PROJ.stap={t:"Stage — Bornes Wi-Fi Cisco Aironet",ctx:"Flashage et configuration de points d'accès pendant mon stage chez Autoliv (mai-juin 2026).",steps:["Câblage PoE et console vers un Raspberry Pi.","Mode configuration et serveur TFTP.","Flashage du firmware et configuration.","Tests Wi-Fi 2,4 / 5 GHz et DHCP."],tools:["Cisco Aironet","Raspberry Pi","Minicom","TFTP","PoE"],imgs:[["stage-ap-1","Point d'accès Cisco Aironet alimenté en PoE"],["stage-ap-2","Injecteur PoE : IN vers le switch, OUT vers l'AP"],["stage-ap-3","Bouton Mode maintenu pour passer l'AP en mode configuration"],["stage-ap-4","Transfert du firmware en TFTP et configuration du serveur TFTP"],["stage-ap-5","Réseaux Network_5GHZ et Network_2.4GHZ visibles"],["stage-ap-6","Adresse IP obtenue par DHCP (pas d'APIPA)"]]};
   const pm = document.getElementById('projModal');
   if (pm) {
     const $ = id => document.getElementById(id);
@@ -656,7 +742,7 @@
       $('pmSteps').innerHTML = ''; d.steps.forEach(t => { const li = document.createElement('li'); li.textContent = t; $('pmSteps').appendChild(li); });
       $('pmTools').innerHTML = ''; d.tools.forEach(t => { const c = document.createElement('span'); c.className = 'chip'; c.textContent = t; $('pmTools').appendChild(c); });
       $('pmThumbs').innerHTML = ''; $('pmFig').style.display = d.imgs.length ? '' : 'none';
-      d.imgs.forEach(([src, cap], i) => { const t = document.createElement('button'); t.type = 'button'; t.title = cap; t.innerHTML = '<img src="projets/' + src + '.webp" alt="">'; t.addEventListener('click', () => show(src, cap, t)); $('pmThumbs').appendChild(t); if (i === 0) show(src, cap, t); });
+      d.imgs.forEach(([src, cap], i) => { const t = document.createElement('button'); t.type = 'button'; t.title = cap; t.innerHTML = '<img src="projets/' + src + '.webp" alt="">'; t.addEventListener('click', () => show(src, cap, t)); $('pmThumbs').appendChild(t); if (i === (+b.dataset.i || 0)) show(src, cap, t); });
       $('pmThumbs').style.display = d.imgs.length > 1 ? '' : 'none';
       pm.showModal(); pm.scrollTop = 0;
     }));
